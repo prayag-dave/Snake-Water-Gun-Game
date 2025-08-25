@@ -19,7 +19,7 @@ The program randomly selects a choice for the computer, compares it with your in
 ---
 
 ## 🖥️ Sample Gameplay
-
+<img width="314" height="118" alt="snake_water_gun_python_output" src="https://github.com/user-attachments/assets/fed57e40-93ee-4928-8569-1f7576c91fc2" />
 
 ---
 
@@ -44,5 +44,6 @@ The program randomly selects a choice for the computer, compares it with your in
 ---
 
 ⭐ If you like this project, don’t forget to **star the repo**!
+
 
 
